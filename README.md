@@ -62,4 +62,4 @@ Other cal* programs (a Bulwark calendar settings tool, a sync config tool) becom
 - `nix fmt`: formats Nix files with `nixfmt`.
 - `nix build .#calp`: builds the public `calp` package directly.
 
-License: MIT (LICENSE).
+License: `MIT OR Apache-2.0` (`LICENSE-MIT`, `LICENSE-APACHE`).
