@@ -9,8 +9,8 @@
     };
   };
   calg = {
-    version = "0.3.6";
-    hash = "sha256-Mp6grC7/1Zij7s21Ld5RDQ85aKMZ1AxBxlxFaUTNTQI=";
+    version = "0.4.0";
+    hash = "sha256-ntTcr+xeR6v4MO07pD+nU/erFIdI6UfjKeqs6VHqUNI=";
   };
   cstm = {
     version = "0.1.0";
