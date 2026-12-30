@@ -8,7 +8,7 @@
     # talks to (stalwart-cli 1.0.14 is the one verified against server 1.2.1; the main nixpkgs of this flake carries an
     # older one, nixos-unstable already a 2.x). A bump of this input is a deliberate step, checked against the server.
     # The pin is this repository's own: nixmail pins its own revision of stalwart-cli.
-    nixpkgs-stalwart-cli.url = "github:NixOS/nixpkgs/25359dbca5c2643c6a69a69f8dc8ac614b0b5e53";
+    nixpkgs-stalwart-cli.url = "github:NixOS/nixpkgs/fe12b77acbd8dd6fe806d7e627d0bb343576bc59";
   };
 
   outputs =
